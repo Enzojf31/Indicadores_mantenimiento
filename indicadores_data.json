@@ -1,6 +1,6 @@
 {
   "cutoffIso": "2026-11-13T14:48",
-  "lastUpdated": "2026-11-27T12:54:52.204Z",
+  "lastUpdated": "2026-11-27T12:55:24.352Z",
   "events": [
     {
       "id": 1794597086786,
@@ -715,6 +715,23 @@
       "description": "Corrección de falso contacto generaba parada del soplador del motor",
       "duration": 0.17,
       "hmFormat": "0 h 10 min"
+    },
+    {
+      "id": 1795784123351,
+      "area": "Cariña Norte",
+      "equipment": "MPP #2",
+      "eventType": "FALLA",
+      "maintenanceType": null,
+      "eventNum": 5,
+      "startDateTime": "2026-10-23T13:30",
+      "endDateTime": "2026-10-23T13:35",
+      "date": "2026-10-23",
+      "displayRange": "23/10/2026 13:30 — 23/10/2026 13:35",
+      "monthKey": "2026-10",
+      "system": "Instrumentación / Protección",
+      "description": "Alta temperatura de motor",
+      "duration": 0.08,
+      "hmFormat": "0 h 05 min"
     }
   ]
 }
