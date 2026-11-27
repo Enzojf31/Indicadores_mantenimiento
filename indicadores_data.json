@@ -1,6 +1,6 @@
 {
   "cutoffIso": "2026-11-13T14:48",
-  "lastUpdated": "2026-11-13T19:19:01.697Z",
+  "lastUpdated": "2026-11-27T12:48:35.983Z",
   "events": [
     {
       "id": 1794597086786,
@@ -698,6 +698,23 @@
       "description": "Protección por alta temperatura a la bomba 2 (Alta temperatura de la bomba)",
       "duration": 1,
       "hmFormat": "1 h 00 min"
+    },
+    {
+      "id": 1795783714782,
+      "area": "Cariña Norte",
+      "equipment": "MPP #1",
+      "eventType": "MANTENIMIENTO",
+      "maintenanceType": "CORRECTIVO",
+      "eventNum": 1,
+      "startDateTime": "2026-10-23T14:00",
+      "endDateTime": "2026-10-23T14:10",
+      "date": "2026-10-23",
+      "displayRange": "23/10/2026 14:00 — 23/10/2026 14:10",
+      "monthKey": "2026-10",
+      "system": "Eléctrico / Motor",
+      "description": "Corrección de falso contacto generaba parada del soplador del motor",
+      "duration": 0.17,
+      "hmFormat": "0 h 10 min"
     }
   ]
 }
