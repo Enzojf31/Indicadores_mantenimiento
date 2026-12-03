@@ -746,5 +746,22 @@
     "description": "Mantenimiento preventivo mensual (2.00 h): engrase general y calibración de instrumentación",
     "duration": 2,
     "hmFormat": "2 h 00 min"
+  },
+  {
+    "id": 1796331714902,
+    "area": "Cariña Norte",
+    "equipment": "MPP #1",
+    "eventType": "FALLA",
+    "maintenanceType": null,
+    "eventNum": 3,
+    "startDateTime": "2026-10-12T02:30",
+    "endDateTime": "2026-10-12T08:13",
+    "date": "2026-10-12",
+    "displayRange": "12/10/2026 02:30 — 12/10/2026 08:13",
+    "monthKey": "2026-10",
+    "system": "Eléctrico / Motor",
+    "description": "Falla Eléctrica (transformador de potencia dañado)",
+    "duration": 5.72,
+    "hmFormat": "5 h 43 min"
   }
 ]
