@@ -11,10 +11,17 @@
     "date": "2026-09-08",
     "displayRange": "08/09/2026 08:00 — 10/09/2026 19:39",
     "monthKey": "2026-09",
-    "system": "Eléctrico / Motor",
-    "description": "Falla de motor eléctrico y reemplazo de motor",
+    "system": "Mecánico / Bomba",
+    "description": "Falla de bomba por fractura de tornillo y reemplazo de bomba Bornemann",
     "duration": 59.65,
-    "hmFormat": "59 h 39 min"
+    "hmFormat": "59 h 39 min",
+    "utCode": "FASTDBK-CNEM1-SIBTRCRU-SSMPP01",
+    "utSystem": "S/S BOMBEO MULTIFASICO 1",
+    "subsistema": "Bomba Multifásica / Motor Eléctrico",
+    "modoFalla": "Falla Estructural",
+    "causaFalla": "Fatiga Mecánica/Térmica",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Parada no programada en equipo"
   },
   {
     "id": 2,
@@ -31,7 +38,14 @@
     "system": "Eléctrico",
     "description": "Falla eléctrica por transformador quemado",
     "duration": 5.67,
-    "hmFormat": "5 h 40 min"
+    "hmFormat": "5 h 40 min",
+    "utCode": "FASTDBK-CNEM1-SIBTRCRU-SSMPP01",
+    "utSystem": "S/S BOMBEO MULTIFASICO 1",
+    "subsistema": "Bomba Multifásica / Motor Eléctrico",
+    "modoFalla": "Falla Operacional",
+    "causaFalla": "Componente Defectuoso",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Parada no programada en equipo"
   },
   {
     "id": 3,
@@ -48,7 +62,14 @@
     "system": "Mecánico / Bomba",
     "description": "Alta temperatura en la carcasa",
     "duration": 3.5,
-    "hmFormat": "3 h 30 min"
+    "hmFormat": "3 h 30 min",
+    "utCode": "FASTDBK-CNEM2-SIBTRCRU-SSMPP02",
+    "utSystem": "S/S BOMBEO MULTIFASICO 2",
+    "subsistema": "Bomba Multifásica / Motor Eléctrico",
+    "modoFalla": "Falla Operacional",
+    "causaFalla": "Componente Defectuoso",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Parada no programada en equipo"
   },
   {
     "id": 4,
@@ -65,7 +86,14 @@
     "system": "Mecánico / Sellado",
     "description": "Reemplazo de estopera del lado acople a causa de fuga de aceite",
     "duration": 6,
-    "hmFormat": "6 h 00 min"
+    "hmFormat": "6 h 00 min",
+    "utCode": "FASTDBK-CNEM2-SIBTRCRU-SSMPP02",
+    "utSystem": "S/S BOMBEO MULTIFASICO 2",
+    "subsistema": "Bomba Multifásica / Motor Eléctrico",
+    "modoFalla": "Falla Operacional",
+    "causaFalla": "Componente Defectuoso",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Parada no programada en equipo"
   },
   {
     "id": 5,
@@ -82,7 +110,14 @@
     "system": "Electromecánico / Motor",
     "description": "Falla crítica de rodamiento de motor y reemplazo",
     "duration": 15,
-    "hmFormat": "15 h 00 min"
+    "hmFormat": "15 h 00 min",
+    "utCode": "FASTDBK-CNEM2-SIBTRCRU-SSMPP02",
+    "utSystem": "S/S BOMBEO MULTIFASICO 2",
+    "subsistema": "Bomba Multifásica / Motor Eléctrico",
+    "modoFalla": "Falla Operacional",
+    "causaFalla": "Componente Defectuoso",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Parada no programada en equipo"
   },
   {
     "id": 6,
@@ -99,7 +134,14 @@
     "system": "Instrumentación / Protección",
     "description": "Protección por alta temperatura a la bomba 2 (Alta temperatura de la bomba)",
     "duration": 1,
-    "hmFormat": "1 h 00 min"
+    "hmFormat": "1 h 00 min",
+    "utCode": "FASTDBK-CNEM2-SIBTRCRU-SSMPP02",
+    "utSystem": "S/S BOMBEO MULTIFASICO 2",
+    "subsistema": "Bomba Multifásica / Motor Eléctrico",
+    "modoFalla": "Falla Operacional",
+    "causaFalla": "Componente Defectuoso",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Parada no programada en equipo"
   },
   {
     "id": 7,
@@ -116,7 +158,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo programado (55 min): inspección general, lubricación y verificación de parámetros",
     "duration": 0.92,
-    "hmFormat": "0 h 55 min"
+    "hmFormat": "0 h 55 min",
+    "utCode": "FASTDBK-CNEMD-SIBTRCRU-SSD01",
+    "utSystem": "S/S BOMBEO DUPLEX 1",
+    "subsistema": "Bomba Dúplex / Motor Eléctrico / Variador de Frecuencia",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 8,
@@ -133,7 +182,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo programado (65 min): revisión de válvulas, empaquetaduras y nivel de aceite",
     "duration": 1.08,
-    "hmFormat": "1 h 05 min"
+    "hmFormat": "1 h 05 min",
+    "utCode": "FASTDBK-CNEMD-SIBTRCRU-SSD01",
+    "utSystem": "S/S BOMBEO DUPLEX 1",
+    "subsistema": "Bomba Dúplex / Motor Eléctrico / Variador de Frecuencia",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 9,
@@ -150,7 +206,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo programado (50 min): inspección de pistones, correas y ajuste mecánico",
     "duration": 0.83,
-    "hmFormat": "0 h 50 min"
+    "hmFormat": "0 h 50 min",
+    "utCode": "FASTDBK-CNEMD-SIBTRCRU-SSD01",
+    "utSystem": "S/S BOMBEO DUPLEX 1",
+    "subsistema": "Bomba Dúplex / Motor Eléctrico / Variador de Frecuencia",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 10,
@@ -167,7 +230,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo programado (70 min): cambio de filtros, engrase y control operacional",
     "duration": 1.17,
-    "hmFormat": "1 h 10 min"
+    "hmFormat": "1 h 10 min",
+    "utCode": "FASTDBK-CNEMD-SIBTRCRU-SSD01",
+    "utSystem": "S/S BOMBEO DUPLEX 1",
+    "subsistema": "Bomba Dúplex / Motor Eléctrico / Variador de Frecuencia",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 101,
@@ -184,7 +254,14 @@
     "system": "Mecánico / Bomba",
     "description": "Mantenimiento preventivo mensual: inspección de válvulas y lubricación",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM01",
+    "utSystem": "S/S BOMBEO CRUDO 1",
+    "subsistema": "Sin equipos cargados actualmente (Histórico previo traslado 26/09)",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 102,
@@ -201,7 +278,14 @@
     "system": "Mecánico / Bomba",
     "description": "Mantenimiento preventivo mensual: ajuste de empaquetaduras y nivel de aceite",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM02",
+    "utSystem": "S/S BOMBEO CRUDO 2",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 103,
@@ -218,7 +302,14 @@
     "system": "Mecánico / Bomba",
     "description": "Mantenimiento preventivo mensual: revisión de pistones y sellos",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM03",
+    "utSystem": "S/S BOMBEO CRUDO 3",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 104,
@@ -235,7 +326,14 @@
     "system": "Mecánico / Bomba",
     "description": "Mantenimiento preventivo mensual: verificación de presión y lubricación",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM04",
+    "utSystem": "S/S BOMBEO CRUDO 4",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 105,
@@ -252,7 +350,14 @@
     "system": "Eléctrico / Arrancador",
     "description": "Integración y pruebas preventivas de arrancador activo (23/04)",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM01",
+    "utSystem": "S/S BOMBEO CRUDO 1",
+    "subsistema": "Sin equipos cargados actualmente (Histórico previo traslado 26/09)",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 106,
@@ -269,7 +374,14 @@
     "system": "Eléctrico / Arrancador",
     "description": "Integración y pruebas preventivas de arrancador activo (23/04)",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM02",
+    "utSystem": "S/S BOMBEO CRUDO 2",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 107,
@@ -286,7 +398,14 @@
     "system": "Eléctrico / Arrancador",
     "description": "Integración y pruebas preventivas de arrancador activo (23/04)",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM03",
+    "utSystem": "S/S BOMBEO CRUDO 3",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 108,
@@ -303,7 +422,14 @@
     "system": "Eléctrico / Arrancador",
     "description": "Integración y pruebas preventivas de arrancador activo (23/04)",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM04",
+    "utSystem": "S/S BOMBEO CRUDO 4",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 109,
@@ -320,7 +446,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: cambio de filtros y torqueo",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM01",
+    "utSystem": "S/S BOMBEO CRUDO 1",
+    "subsistema": "Sin equipos cargados actualmente (Histórico previo traslado 26/09)",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 110,
@@ -337,7 +470,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: cambio de filtros y torqueo",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM02",
+    "utSystem": "S/S BOMBEO CRUDO 2",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 111,
@@ -354,7 +494,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: cambio de filtros y torqueo",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM03",
+    "utSystem": "S/S BOMBEO CRUDO 3",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 112,
@@ -371,7 +518,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: cambio de filtros y torqueo",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM04",
+    "utSystem": "S/S BOMBEO CRUDO 4",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 113,
@@ -388,7 +542,14 @@
     "system": "Mecánico / Sellado",
     "description": "Mantenimiento preventivo mensual: ajuste de prensaestopas y revisión arrancador",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM01",
+    "utSystem": "S/S BOMBEO CRUDO 1",
+    "subsistema": "Sin equipos cargados actualmente (Histórico previo traslado 26/09)",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 114,
@@ -405,7 +566,14 @@
     "system": "Mecánico / Sellado",
     "description": "Mantenimiento preventivo mensual: ajuste de prensaestopas y revisión arrancador",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM02",
+    "utSystem": "S/S BOMBEO CRUDO 2",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 115,
@@ -422,7 +590,14 @@
     "system": "Mecánico / Sellado",
     "description": "Mantenimiento preventivo mensual: ajuste de prensaestopas y revisión arrancador",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM03",
+    "utSystem": "S/S BOMBEO CRUDO 3",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 116,
@@ -439,7 +614,14 @@
     "system": "Mecánico / Sellado",
     "description": "Mantenimiento preventivo mensual: ajuste de prensaestopas y revisión arrancador",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM04",
+    "utSystem": "S/S BOMBEO CRUDO 4",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 117,
@@ -456,7 +638,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: inspección de correas y alineación",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM01",
+    "utSystem": "S/S BOMBEO CRUDO 1",
+    "subsistema": "Sin equipos cargados actualmente (Histórico previo traslado 26/09)",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 118,
@@ -473,7 +662,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: inspección de correas y alineación",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM02",
+    "utSystem": "S/S BOMBEO CRUDO 2",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 119,
@@ -490,7 +686,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: inspección de correas y alineación",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM03",
+    "utSystem": "S/S BOMBEO CRUDO 3",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 120,
@@ -507,7 +710,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: inspección de correas y alineación",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM04",
+    "utSystem": "S/S BOMBEO CRUDO 4",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 121,
@@ -524,7 +734,14 @@
     "system": "Eléctrico / Arrancador",
     "description": "Mantenimiento preventivo mensual: termografía en arrancador y motor",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM01",
+    "utSystem": "S/S BOMBEO CRUDO 1",
+    "subsistema": "Sin equipos cargados actualmente (Histórico previo traslado 26/09)",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 122,
@@ -541,7 +758,14 @@
     "system": "Eléctrico / Arrancador",
     "description": "Mantenimiento preventivo mensual: termografía en arrancador y motor",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM02",
+    "utSystem": "S/S BOMBEO CRUDO 2",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 123,
@@ -558,7 +782,14 @@
     "system": "Eléctrico / Arrancador",
     "description": "Mantenimiento preventivo mensual: termografía en arrancador y motor",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM03",
+    "utSystem": "S/S BOMBEO CRUDO 3",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 124,
@@ -575,7 +806,14 @@
     "system": "Eléctrico / Arrancador",
     "description": "Mantenimiento preventivo mensual: termografía en arrancador y motor",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM04",
+    "utSystem": "S/S BOMBEO CRUDO 4",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 125,
@@ -592,7 +830,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual (previo a traslado a Cariña Norte el 26/09)",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM01",
+    "utSystem": "S/S BOMBEO CRUDO 1",
+    "subsistema": "Sin equipos cargados actualmente (Histórico previo traslado 26/09)",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 126,
@@ -609,7 +854,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: cambio de aceite y revisión de válvulas",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM02",
+    "utSystem": "S/S BOMBEO CRUDO 2",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 127,
@@ -626,7 +878,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual (previo a desconexión de motor 26/09)",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM03",
+    "utSystem": "S/S BOMBEO CRUDO 3",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 128,
@@ -643,7 +902,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual: cambio de aceite y revisión de válvulas",
     "duration": 1.5,
-    "hmFormat": "1 h 30 min"
+    "hmFormat": "1 h 30 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM04",
+    "utSystem": "S/S BOMBEO CRUDO 4",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 129,
@@ -660,7 +926,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo integral (3.00 h) — unidad activa en servicio continuo",
     "duration": 3,
-    "hmFormat": "3 h 00 min"
+    "hmFormat": "3 h 00 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM02",
+    "utSystem": "S/S BOMBEO CRUDO 2",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 130,
@@ -677,7 +950,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo integral (3.00 h) — unidad activa en servicio continuo",
     "duration": 3,
-    "hmFormat": "3 h 00 min"
+    "hmFormat": "3 h 00 min",
+    "utCode": "FASTCAR-CEFS1-SIBTRCRU-SSBOM04",
+    "utSystem": "S/S BOMBEO CRUDO 4",
+    "subsistema": "Bomba Reciprocante / Motor Eléctrico / Arrancador",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 201,
@@ -694,7 +974,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual (2.00 h): limpieza de filtro de succión y revisión de sello",
     "duration": 2,
-    "hmFormat": "2 h 00 min"
+    "hmFormat": "2 h 00 min",
+    "utCode": "FASTBAR-BAED0-SIBRECRU-SSBOM11",
+    "utSystem": "S/S DE RECIRCULACIÓN A TQ-55006",
+    "subsistema": "Bomba circular",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 202,
@@ -711,7 +998,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual (2.00 h): verificación de alineación y lubricación de rodamientos",
     "duration": 2,
-    "hmFormat": "2 h 00 min"
+    "hmFormat": "2 h 00 min",
+    "utCode": "FASTBAR-BAED0-SIBRECRU-SSBOM11",
+    "utSystem": "S/S DE RECIRCULACIÓN A TQ-55006",
+    "subsistema": "Bomba circular",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 203,
@@ -728,7 +1022,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual (2.00 h): inspección de impulsor, vibración y parámetros eléctricos",
     "duration": 2,
-    "hmFormat": "2 h 00 min"
+    "hmFormat": "2 h 00 min",
+    "utCode": "FASTBAR-BAED0-SIBRECRU-SSBOM11",
+    "utSystem": "S/S DE RECIRCULACIÓN A TQ-55006",
+    "subsistema": "Bomba circular",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 204,
@@ -745,7 +1046,14 @@
     "system": "Mantenimiento Preventivo General",
     "description": "Mantenimiento preventivo mensual (2.00 h): engrase general y calibración de instrumentación",
     "duration": 2,
-    "hmFormat": "2 h 00 min"
+    "hmFormat": "2 h 00 min",
+    "utCode": "FASTBAR-BAED0-SIBRECRU-SSBOM11",
+    "utSystem": "S/S DE RECIRCULACIÓN A TQ-55006",
+    "subsistema": "Bomba circular",
+    "modoFalla": "No Aplica (Preventivo)",
+    "causaFalla": "Mantenimiento Programado (PM02)",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Mantenimiento PREVENTIVO ejecutado sin falla"
   },
   {
     "id": 1796331799821,
@@ -762,6 +1070,13 @@
     "system": "Eléctrico / Motor",
     "description": "Falla Eléctrica (transformador de potencia dañado)",
     "duration": 5.72,
-    "hmFormat": "5 h 43 min"
+    "hmFormat": "5 h 43 min",
+    "utCode": "FASTDBK-CNEMD-SIBTRCRU-SSD01",
+    "utSystem": "S/S BOMBEO DUPLEX 1",
+    "subsistema": "Bomba Dúplex / Motor Eléctrico / Variador de Frecuencia",
+    "modoFalla": "Falla Operacional",
+    "causaFalla": "Componente Defectuoso",
+    "especialidad": "Mecánica",
+    "efectoFalla": "Parada no programada en equipo"
   }
 ]
